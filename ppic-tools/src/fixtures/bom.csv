@@ -1,0 +1,7 @@
+sku,product_name,material_name,qty_per_unit,unit,yield_factor
+BK-ORI,Bolu Kukus Original,Telur,2,butir,1
+BK-ORI,Bolu Kukus Original,Tepung Terigu,0.12,kg,1
+BK-ORI,Bolu Kukus Original,Gula Pasir,0.08,kg,1
+BPK-KCG,Bakpia Kukus Kacang Hijau,Kacang Hijau,0.05,kg,1
+BPK-KCG,Bakpia Kukus Kacang Hijau,Tepung Terigu,0.09,kg,1
+BPK-KCG,Bakpia Kukus Kacang Hijau,Gula Pasir,0.03,kg,1

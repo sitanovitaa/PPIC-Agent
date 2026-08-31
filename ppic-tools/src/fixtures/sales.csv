@@ -1,0 +1,9 @@
+date,sku,product_name,channel,outlet,qty_sold
+2026-05-14,BK-ORI,Bolu Kukus Original,offline,store-a,120
+2026-05-15,BK-ORI,Bolu Kukus Original,offline,store-a,110
+2026-05-16,BK-ORI,Bolu Kukus Original,online,online-a,130
+2026-05-17,BK-ORI,Bolu Kukus Original,offline,store-b,140
+2026-05-14,BPK-KCG,Bakpia Kukus Kacang Hijau,offline,store-a,90
+2026-05-15,BPK-KCG,Bakpia Kukus Kacang Hijau,online,online-b,95
+2026-05-16,BPK-KCG,Bakpia Kukus Kacang Hijau,offline,store-b,100
+2026-05-17,BPK-KCG,Bakpia Kukus Kacang Hijau,offline,store-c,105

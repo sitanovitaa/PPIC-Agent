@@ -1,0 +1,24 @@
+# PPIC Planning Rules
+
+- Use required inputs only; do not backfill missing operational data with guesses.
+- Produce one daily planning result per run.
+- Keep product, stock, and material references consistent with source files.
+- Surface shortages, overproduction risk, and missing BOM coverage as alerts.
+- Record every manual assumption in the `assumptions` section.
+- Treat the JSON file as the source of truth for workbook generation.
+- PPIC store sales-plan baseline uses the last 4 available occurrences of the same weekday, per outlet and SKU.
+- If fewer than 4 matching weekdays are available, use all matching weekdays and flag the lower sample count.
+- In enhanced store mode, calculate each store/SKU net requirement from its same-weekday forecast, applicable production rule/buffer, and sellable store stock. A net requirement must not be negative.
+- Treat `nearExpiryQty` as separate from sellable stock by default. It must not reduce the production or allocation recommendation until PPIC provides an explicit expiry policy.
+- Enhanced store mode requires both `--store-stock` and `--production-rules`; otherwise retain the legacy aggregate flow.
+- Match SKU and outlet/store identities exactly against the approved master mapping. Never infer a mapping from a similar name; issue an alert for correction.
+- The legacy aggregate planner may still use up to the last 14 selling days per SKU until its input is migrated to outlet-level history.
+- Apply `demand_factor` from the run date calendar row as a deterministic multiplier.
+- If no calendar factor exists for the run date, use adjustment factor `1.00`.
+- Teams may also pass a manual default factor when they intentionally want a documented uplift or discount rule, for example `1.05` for a mild weekend uplift.
+- MINI planning is dynamic: net requirement equals demand plus target ending stock minus available stock.
+- Default MINI yield is 70 pieces per bowl; round bowls upward and allow configurable minimum and bowl increment.
+- All generated sales plans, request plans, and production bowls remain drafts pending PPIC review.
+- PPIC must review and approve every production, purchasing, or distribution action. Agent output is a recommendation and audit record, not an authorization.
+- BOM is restricted data. It may drive material calculations but must never appear in store allocation output, shared sales plans, or external data extracts.
+- A POS feed can replace manual file extraction only after mapping and field validation; credentials must remain outside the repository and all POS data must pass the same planning rules.

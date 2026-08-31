@@ -1,0 +1,3 @@
+outlet,sku,product_name,sellable_stock_qty,near_expiry_stock_qty,unit,last_updated
+store-a,BK-ORI,Bolu Kukus Original,10,2,pcs,2026-05-18T05:30:00+07:00
+store-b,BK-ORI,Bolu Kukus Original,5,0,pcs,2026-05-18T05:30:00+07:00

@@ -1,0 +1,30 @@
+.DS_Store
+node_modules/
+dist/
+coverage/
+
+# Confidential operational data. Keep templates and docs versionable.
+Dokumen Referensi/
+social-workspace/
+/docs/plans/
+/task.json
+ppic-workspace/inputs/*
+!ppic-workspace/inputs/README.md
+!ppic-workspace/inputs/*.template.csv
+ppic-workspace/runs/
+ppic-workspace/outputs/
+ppic-workspace/exports/
+ppic-workspace/build-sales-report/
+ppic-workspace/scripts/
+ppic-tools/ppic-workspace/
+__pycache__/
+*.pyc
+*.local.csv
+*.local.xlsx
+*.local.json
+*.private.csv
+*.private.xlsx
+*.private.json
+.env
+.env.*
+!.env.example
